@@ -368,7 +368,6 @@ def extract_losses(
                     preds = encoder(pieces,masks_pred,decoder_blocks=mae_decoder_blocks)
                   
                     preds = preds.view(num_videos,-1,*preds.shape[1:])
-                    preds = torch.zeros_like(preds,device=preds.device)
                     targets = targets.view(num_videos,-1,*targets.shape[1:])
 
                 else:
